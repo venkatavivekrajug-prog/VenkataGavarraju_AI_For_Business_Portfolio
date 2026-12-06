@@ -30,7 +30,7 @@ Generative AI was used as a supporting tool in several course projects. I used i
 
 
 ## Link to the Project Notebooks and Documents<br>
-[Link to Project on Google] (https://drive.google.com/drive/folders/1UZR60wBfQN7KUDw55CgMdLM2sqmIMGH5?usp=sharing)<br>
+[Link to Project on Google](https://drive.google.com/drive/folders/1UZR60wBfQN7KUDw55CgMdLM2sqmIMGH5?usp=sharing)<br>
 
 
 
